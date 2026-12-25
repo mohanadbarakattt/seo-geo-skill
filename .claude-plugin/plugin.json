@@ -1,0 +1,24 @@
+{
+  "name": "seo",
+  "version": "1.0.0",
+  "description": "Finds what people really search for, what hides your site from Google and AI answers, and what to fix first.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/seo-geo-skill",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "keyword-research",
+    "ai-seo",
+    "technical-seo",
+    "claude-skills",
+    "claude-code",
+    "agent-skills",
+    "generative-engine-optimization",
+    "python"
+  ]
+}

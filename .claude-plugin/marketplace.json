@@ -1,0 +1,14 @@
+{
+  "name": "seo-geo-skill",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Finds what people really search for, what hides your site from Google and AI answers, and what to fix first.",
+  "plugins": [
+    {
+      "name": "seo",
+      "source": "./",
+      "description": "Finds what people really search for, what hides your site from Google and AI answers, and what to fix first."
+    }
+  ]
+}
