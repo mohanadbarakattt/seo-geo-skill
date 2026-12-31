@@ -80,3 +80,6 @@ Two small Python tools collect the proof. The skill turns it into at most five f
 All of them, with pictures and an AI connector: [mbai-group.com/open-source](https://mbai-group.com/open-source)
 
 Did it help, or go wrong? [Open an issue](https://github.com/mohanadbarakattt/seo-geo-skill/issues) and say what you asked and what came back.
+
+
+Like this? Tip $5 in crypto: https://nowpayments.io/payment/?iid=5335075414
